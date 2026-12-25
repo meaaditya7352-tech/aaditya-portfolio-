@@ -1,0 +1,31 @@
+AADITYA RAJ — FREE PORTFOLIO DEPLOYMENT GUIDE
+============================================
+
+WHAT THIS ZIP DOES
+- Keeps your existing portfolio design, project records, and images.
+- Uses Render's FREE web service and its free public URL ending in .onrender.com.
+- No paid custom domain is required.
+- This is a React + Vite + Express app, so deploy it as a web service (not a static-only Netlify site).
+
+DEPLOY STEPS
+1. Extract this ZIP on your computer.
+2. Create a GitHub repository. Upload the extracted FILES/FOLDERS into the repository root (not the ZIP file).
+3. Open https://render.com/ and sign in.
+4. Choose New > Blueprint and connect your GitHub repository containing render.yaml.
+5. Render reads render.yaml. Confirm the service uses the FREE plan and create/deploy it.
+6. In the service's Environment settings, enter:
+   ADMIN_EMAIL = your chosen admin email
+   ADMIN_PASSWORD = a new, strong password (do not reuse your email password)
+7. Wait for deployment. Open the public URL ending in .onrender.com.
+8. Test the homepage, images, contact links, and admin login.
+9. Use the complete public URL (including https://) in Freepik's website/portfolio URL field, if Freepik accepts hosted subdomains.
+
+IMPORTANT FREE-PLAN LIMITATIONS
+- Render free services can sleep after inactivity; the first visit after sleep may take a little time to load.
+- Free services do not provide a persistent disk. Admin edits and uploaded files stored by the app can be lost after a restart, redeploy, or sleep-related instance replacement.
+- The original portfolio content and images included in this ZIP are bundled and will be available after deployment. Avoid relying on the admin upload feature for permanent storage on the free plan.
+- A successful deployment creates the public URL. This ZIP alone does not publish the site; you must connect your GitHub account and deploy it.
+
+SECURITY
+- Never put your Gemini/API key or admin password in source code or upload them to GitHub.
+- Set ADMIN_EMAIL and ADMIN_PASSWORD only in Render Environment settings.

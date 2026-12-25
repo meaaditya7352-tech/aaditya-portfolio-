@@ -1,0 +1,1048 @@
+{
+  "version": 1,
+  "tokenVersion": 1,
+  "admin": null,
+  "categories": [
+    {
+      "id": "cat-youtube-thumbnail-design",
+      "name": "YouTube Thumbnail Design",
+      "slug": "youtube-thumbnail-design",
+      "filterGroup": "Thumbnails",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-poster-design",
+      "name": "Poster Design",
+      "slug": "poster-design",
+      "filterGroup": "Posters",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-logo-design",
+      "name": "Logo Design",
+      "slug": "logo-design",
+      "filterGroup": "Logos",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-branding-design",
+      "name": "Branding Design",
+      "slug": "branding-design",
+      "filterGroup": "Branding",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-social-media-design",
+      "name": "Social Media Design",
+      "slug": "social-media-design",
+      "filterGroup": "Social Media",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-instagram-carousel",
+      "name": "Instagram Carousel",
+      "slug": "instagram-carousel",
+      "filterGroup": "Social Media",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-banner-design",
+      "name": "Banner Design",
+      "slug": "banner-design",
+      "filterGroup": "Banners",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-visiting-card-design",
+      "name": "Visiting Card Design",
+      "slug": "visiting-card-design",
+      "filterGroup": "Print Design",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-advertisement-design",
+      "name": "Advertisement Design",
+      "slug": "advertisement-design",
+      "filterGroup": "Social Media",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    },
+    {
+      "id": "cat-other-designs",
+      "name": "Other Designs",
+      "slug": "other-designs",
+      "filterGroup": "Other",
+      "createdAt": "2026-12-23T12:17:41.559Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-poster-mustang-gtd",
+      "title": "Mustang GTD Automotive Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "High-contrast monochrome automotive poster showcasing front, cockpit, and rear perspectives of the Ford Mustang GTD with bold typography and performance spec callouts.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-mustang-gtd",
+          "url": "/uploads/img-poster-mustang-gtd.jpg",
+          "filename": "img-poster-mustang-gtd.jpg",
+          "originalName": "GTD_Car_3884ee8d.jpg",
+          "mimeType": "image/jpeg",
+          "size": 327160,
+          "uploadedAt": "2026-12-23T13:16:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:16:04.000Z",
+      "updatedAt": "2026-12-23T13:16:04.000Z"
+    },
+    {
+      "id": "proj-poster-havells-trimmer",
+      "title": "Havells Trimmer Product Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Commercial product advertisement poster featuring a crisp blue gradient studio backdrop, bold headline hierarchy, product cutout, and key feature callouts.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-havells-trimmer",
+          "url": "/uploads/img-poster-havells-trimmer.jpg",
+          "filename": "img-poster-havells-trimmer.jpg",
+          "originalName": "havels_dd2a3a38.jpg",
+          "mimeType": "image/jpeg",
+          "size": 178534,
+          "uploadedAt": "2026-12-23T13:16:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:16:03.000Z",
+      "updatedAt": "2026-12-23T13:16:03.000Z"
+    },
+    {
+      "id": "proj-poster-model-studio",
+      "title": "Model Editorial Fashion Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Split editorial fashion poster combining a purple-tinted studio portrait on dark contrast with oversized vertical display typography and geometric accents.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-model-studio",
+          "url": "/uploads/img-poster-model-studio.jpg",
+          "filename": "img-poster-model-studio.jpg",
+          "originalName": "MODEL_a652b050.jpg",
+          "mimeType": "image/jpeg",
+          "size": 134092,
+          "uploadedAt": "2026-12-23T13:16:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:16:02.000Z",
+      "updatedAt": "2026-12-23T13:16:02.000Z"
+    },
+    {
+      "id": "proj-poster-nike-airforce",
+      "title": "Nike AirForce Limited Edition Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Warm neutral sneaker product poster highlighting a dynamic shoe cutout, vertical outlined background text, size and feature pills, and call-to-action styling.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-nike-airforce",
+          "url": "/uploads/img-poster-nike-airforce.jpg",
+          "filename": "img-poster-nike-airforce.jpg",
+          "originalName": "nike_91159a58.jpg",
+          "mimeType": "image/jpeg",
+          "size": 144384,
+          "uploadedAt": "2026-12-23T13:16:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:16:01.000Z",
+      "updatedAt": "2026-12-23T13:16:01.000Z"
+    },
+    {
+      "id": "proj-thumb-photoshop-course",
+      "title": "Photoshop Full Course In 3 Hours Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Course launch YouTube thumbnail featuring dual presenter cutouts holding Photoshop tools over a blurred workspace with bold red headline bar.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-photoshop-course",
+          "url": "/uploads/img-thumb-photoshop-course.jpg",
+          "filename": "img-thumb-photoshop-course.jpg",
+          "originalName": "thumbnail_12_b7f05300.jpg",
+          "mimeType": "image/jpeg",
+          "size": 287405,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:06.000Z",
+      "updatedAt": "2026-12-23T13:06:06.000Z"
+    },
+    {
+      "id": "proj-thumb-design-from-zero",
+      "title": "Start Graphic Design from Zero Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Dramatic studio YouTube thumbnail combining bold oversized yellow typography, glowing Photoshop and Illustrator icons, and a side-profile designer composition.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-design-from-zero",
+          "url": "/uploads/img-thumb-design-from-zero.jpg",
+          "filename": "img-thumb-design-from-zero.jpg",
+          "originalName": "thumbnail_7_-_Copy_425293cc.jpg",
+          "mimeType": "image/jpeg",
+          "size": 246393,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:05.000Z",
+      "updatedAt": "2026-12-23T13:06:05.000Z"
+    },
+    {
+      "id": "proj-thumb-ai-comparison",
+      "title": "Best AI Tool Comparison Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Tech comparison YouTube thumbnail with glowing AI app icons, dynamic pointer arrows, expressive portrait, and bold yellow callout strip.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-ai-comparison",
+          "url": "/uploads/img-thumb-ai-comparison.jpg",
+          "filename": "img-thumb-ai-comparison.jpg",
+          "originalName": "thumbnail_6_-_Copy_1ff27621.jpg",
+          "mimeType": "image/jpeg",
+          "size": 286620,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:04.000Z",
+      "updatedAt": "2026-12-23T13:06:04.000Z"
+    },
+    {
+      "id": "proj-thumb-jallianwala-bagh",
+      "title": "Jallianwala Bagh Documentary Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Cinematic documentary YouTube thumbnail pairing a torn-paper edge transition, distressed white and red headline, and moody historical composition.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-jallianwala-bagh",
+          "url": "/uploads/img-thumb-jallianwala-bagh.jpg",
+          "filename": "img-thumb-jallianwala-bagh.jpg",
+          "originalName": "thumbnail_3_-_Copy_9afe40ee.jpg",
+          "mimeType": "image/jpeg",
+          "size": 250873,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:03.000Z",
+      "updatedAt": "2026-12-23T13:06:03.000Z"
+    },
+    {
+      "id": "proj-thumb-the-necklace",
+      "title": "Class 10 The Necklace One Shot Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Educational YouTube thumbnail blending character storytelling, gold-glow typography, clean educator cutout, and chapter callout badge.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-the-necklace",
+          "url": "/uploads/img-thumb-the-necklace.jpg",
+          "filename": "img-thumb-the-necklace.jpg",
+          "originalName": "Nackles_-_Copy_3b38ff63.jpg",
+          "mimeType": "image/jpeg",
+          "size": 238541,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:02.000Z",
+      "updatedAt": "2026-12-23T13:06:02.000Z"
+    },
+    {
+      "id": "proj-thumb-not-guilty",
+      "title": "Not Guilty Dramatic Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "High-impact dark YouTube thumbnail featuring fiery orange rim lighting, grunge brush typography, and intense dramatic contrast.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-not-guilty",
+          "url": "/uploads/img-thumb-not-guilty.jpg",
+          "filename": "img-thumb-not-guilty.jpg",
+          "originalName": "thumbnail_11_-_Copy_a0889485.jpg",
+          "mimeType": "image/jpeg",
+          "size": 260210,
+          "uploadedAt": "2026-12-23T13:06:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:06:01.000Z",
+      "updatedAt": "2026-12-23T13:06:01.000Z"
+    },
+    {
+      "id": "proj-thumb-job-vs-youtube",
+      "title": "Job vs YouTube Earnings Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "High-contrast comparison YouTube thumbnail highlighting Job vs YouTube earnings with bold numeric callouts and clean subject cutout.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-job-vs-youtube",
+          "url": "/uploads/img-thumb-job-vs-youtube.jpg",
+          "filename": "img-thumb-job-vs-youtube.jpg",
+          "originalName": "thumbnail_1_581b4026.jpg",
+          "mimeType": "image/jpeg",
+          "size": 177533,
+          "uploadedAt": "2026-12-23T13:02:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:02:02.000Z",
+      "updatedAt": "2026-12-23T13:02:02.000Z"
+    },
+    {
+      "id": "proj-thumb-remove-bg",
+      "title": "Remove Background Tutorial Thumbnail",
+      "categoryId": "cat-youtube-thumbnail-design",
+      "categoryName": "YouTube Thumbnail Design",
+      "description": "Bold tutorial YouTube thumbnail demonstrating background removal with dashed selection cutout, split transparency background, and clear lesson badge.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-thumb-remove-bg",
+          "url": "/uploads/img-thumb-remove-bg.jpg",
+          "filename": "img-thumb-remove-bg.jpg",
+          "originalName": "thumbnail_2_0a2a54ca.jpg",
+          "mimeType": "image/jpeg",
+          "size": 168266,
+          "uploadedAt": "2026-12-23T13:02:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T13:02:01.000Z",
+      "updatedAt": "2026-12-23T13:02:01.000Z"
+    },
+    {
+      "id": "proj-poster-top-model",
+      "title": "Top Model Typography Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Editorial typography poster pairing a monochrome hat portrait with warm-tinted vertical TOP MODEL lettering, crescent moon accent, and bold poster design badge.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-top-model",
+          "url": "/uploads/img-poster-top-model.jpg",
+          "filename": "img-poster-top-model.jpg",
+          "originalName": "top_model_e84bcd8c.jpg",
+          "mimeType": "image/jpeg",
+          "size": 379100,
+          "uploadedAt": "2026-12-23T16:10:01.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:01.000Z",
+      "updatedAt": "2026-12-23T16:10:01.000Z"
+    },
+    {
+      "id": "proj-poster-bmw-m4",
+      "title": "BMW M4 Competition Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Modern automotive poster showcasing the white BMW M4 Competition convertible against perspective typography with key design highlights.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-bmw-m4",
+          "url": "/uploads/img-poster-bmw-m4.png",
+          "filename": "img-poster-bmw-m4.png",
+          "originalName": "BMW_design_ce6ad113.png",
+          "mimeType": "image/png",
+          "size": 465954,
+          "uploadedAt": "2026-12-23T16:10:02.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:02.000Z",
+      "updatedAt": "2026-12-23T16:10:02.000Z"
+    },
+    {
+      "id": "proj-poster-mercedes-benz",
+      "title": "Mercedes-Benz Automotive Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Sleek automotive poster highlighting a silver Mercedes-Benz AMG coupe with perspective background typography and performance feature callouts.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-mercedes-benz",
+          "url": "/uploads/img-poster-mercedes-benz.png",
+          "filename": "img-poster-mercedes-benz.png",
+          "originalName": "Untitled-1_14487a3b.png",
+          "mimeType": "image/png",
+          "size": 498413,
+          "uploadedAt": "2026-12-23T16:10:03.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:03.000Z",
+      "updatedAt": "2026-12-23T16:10:03.000Z"
+    },
+    {
+      "id": "proj-poster-flipkart-delivery",
+      "title": "Flipkart 10-Minute Delivery Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Vibrant promotional social poster for Flipkart 10-minute delivery featuring dynamic blue-and-lime framing, delivery action shot, and bold call-to-action.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-flipkart-delivery",
+          "url": "/uploads/img-poster-flipkart-delivery.jpg",
+          "filename": "img-poster-flipkart-delivery.jpg",
+          "originalName": "flipcart_0acf09b7.jpg",
+          "mimeType": "image/jpeg",
+          "size": 260537,
+          "uploadedAt": "2026-12-23T16:10:04.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:04.000Z",
+      "updatedAt": "2026-12-23T16:10:04.000Z"
+    },
+    {
+      "id": "proj-poster-sony-ps5",
+      "title": "Sony PS5 DualSense Controller Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "High-impact red product poster spotlighting the Sony PlayStation 5 DualSense controller with bold white display typography and feature specs.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-sony-ps5",
+          "url": "/uploads/img-poster-sony-ps5.jpg",
+          "filename": "img-poster-sony-ps5.jpg",
+          "originalName": "sony_poster_f1a7f259.jpg",
+          "mimeType": "image/jpeg",
+          "size": 155616,
+          "uploadedAt": "2026-12-23T16:10:05.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:05.000Z",
+      "updatedAt": "2026-12-23T16:10:05.000Z"
+    },
+    {
+      "id": "proj-poster-time-to-travels",
+      "title": "Time to Travels Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Vibrant travel campaign poster combining a soaring red jet, dashed flight path, alpine lake traveler visual, and bold booking call-to-action.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-time-to-travels",
+          "url": "/uploads/img-poster-time-to-travels.jpg",
+          "filename": "img-poster-time-to-travels.jpg",
+          "originalName": "Untitled-1_4ec13d22.jpg",
+          "mimeType": "image/jpeg",
+          "size": 214709,
+          "uploadedAt": "2026-12-23T16:10:06.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:06.000Z",
+      "updatedAt": "2026-12-23T16:10:06.000Z"
+    },
+    {
+      "id": "proj-poster-cerelac-panda",
+      "title": "Nestle Cerelac Product Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Warm illustrated product poster for Nestle Cerelac featuring playful pandas, mountain framing, fresh apple accents, and clean brand messaging.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-cerelac-panda",
+          "url": "/uploads/img-poster-cerelac-panda.jpg",
+          "filename": "img-poster-cerelac-panda.jpg",
+          "originalName": "panda_d5a86b54.jpg",
+          "mimeType": "image/jpeg",
+          "size": 597831,
+          "uploadedAt": "2026-12-23T16:10:07.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:07.000Z",
+      "updatedAt": "2026-12-23T16:10:07.000Z"
+    },
+    {
+      "id": "proj-poster-birthday-devesh",
+      "title": "Happy Birthday Devesh Sir Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Festive portrait poster with purple halftone textures, vibrant yellow confetti, dynamic script headline, and custom celebratory typography.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-birthday-devesh",
+          "url": "/uploads/img-poster-birthday-devesh.jpg",
+          "filename": "img-poster-birthday-devesh.jpg",
+          "originalName": "birthday_design_8db9660d.png",
+          "mimeType": "image/jpeg",
+          "size": 501025,
+          "uploadedAt": "2026-12-23T16:10:08.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:10:08.000Z",
+      "updatedAt": "2026-12-23T16:10:08.000Z"
+    },
+    {
+      "id": "proj-banner-iphone-18-dark",
+      "title": "iPhone 18 Pro Max Dark Banner",
+      "categoryId": "cat-banner-design",
+      "categoryName": "Banner Design",
+      "description": "Promotional product banner featuring the orange iPhone 18 Pro Max on a dark dotted backdrop with bold white headline and BUY NOW call-to-action.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-banner-iphone-18-dark",
+          "url": "/uploads/img-banner-iphone-18-dark.jpg",
+          "filename": "img-banner-iphone-18-dark.jpg",
+          "originalName": "banner_1_ea69f360.jpg",
+          "mimeType": "image/jpeg",
+          "size": 135847,
+          "uploadedAt": "2026-12-23T16:15:01.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:15:01.000Z",
+      "updatedAt": "2026-12-23T16:15:01.000Z"
+    },
+    {
+      "id": "proj-banner-iphone-18-orange",
+      "title": "iPhone 18 Pro Max Orange Banner",
+      "categoryId": "cat-banner-design",
+      "categoryName": "Banner Design",
+      "description": "Bold monochrome-orange promotional banner matching the iPhone 18 Pro Max finish with clean white display typography and BUY NOW button.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-banner-iphone-18-orange",
+          "url": "/uploads/img-banner-iphone-18-orange.jpg",
+          "filename": "img-banner-iphone-18-orange.jpg",
+          "originalName": "banner_2d8ccf3a.jpg",
+          "mimeType": "image/jpeg",
+          "size": 121326,
+          "uploadedAt": "2026-12-23T16:15:02.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:15:02.000Z",
+      "updatedAt": "2026-12-23T16:15:02.000Z"
+    },
+    {
+      "id": "proj-banner-soniq-home-theater",
+      "title": "SONIQ Home Theater System Banner",
+      "categoryId": "cat-banner-design",
+      "categoryName": "Banner Design",
+      "description": "Vibrant royal blue audio banner showcasing the SONIQ home theater speakers on a marble pedestal with key sound feature highlights and BUY NOW CTA.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-banner-soniq-home-theater",
+          "url": "/uploads/img-banner-soniq-home-theater.jpg",
+          "filename": "img-banner-soniq-home-theater.jpg",
+          "originalName": "poster_f0db03d8.jpg",
+          "mimeType": "image/jpeg",
+          "size": 157130,
+          "uploadedAt": "2026-12-23T16:15:03.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:15:03.000Z",
+      "updatedAt": "2026-12-23T16:15:03.000Z"
+    },
+    {
+      "id": "proj-banner-patna-public-school",
+      "title": "Patna Public School Admission Banner",
+      "categoryId": "cat-banner-design",
+      "categoryName": "Banner Design",
+      "description": "Dark-and-gold school admission banner for Patna Public School (2027-2028) featuring campus photography, facility highlights, and enquiry contact footer.",
+      "projectDate": "2026-12-23",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-banner-patna-public-school",
+          "url": "/uploads/img-banner-patna-public-school.jpg",
+          "filename": "img-banner-patna-public-school.jpg",
+          "originalName": "banner_2_7beb7c7b.jpg",
+          "mimeType": "image/jpeg",
+          "size": 349976,
+          "uploadedAt": "2026-12-23T16:15:04.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-23T16:15:04.000Z",
+      "updatedAt": "2026-12-23T16:15:04.000Z"
+    },
+    {
+      "id": "proj-poster-nova-x1-headphone",
+      "title": "NOVA X1 Wireless Headphone Poster",
+      "categoryId": "cat-poster-design",
+      "categoryName": "Poster Design",
+      "description": "Sleek dark product poster featuring the AUDEZE NOVA X1 wireless headphones with glowing cyan rings, promotional pricing, 38% OFF badge, and 40-hour playtime / Bluetooth 5.3 highlights.",
+      "projectDate": "2026-12-24",
+      "projectUrl": "",
+      "images": [
+        {
+          "id": "img-poster-nova-x1-headphone",
+          "url": "/uploads/img-poster-nova-x1-headphone.jpg",
+          "filename": "img-poster-nova-x1-headphone.jpg",
+          "originalName": "bluetooth_35d00ef1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 188268,
+          "uploadedAt": "2026-12-24T13:40:00.000Z"
+        }
+      ],
+      "published": true,
+      "fitMode": "contain",
+      "createdAt": "2026-12-24T13:40:00.000Z",
+      "updatedAt": "2026-12-24T13:40:00.000Z"
+    }
+  ],
+  "reviews": [],
+  "heroGallery": [
+    {
+      "id": "hero-mustang-gtd-automotive-poste-1",
+      "title": "Mustang GTD Automotive Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-mustang-gtd.jpg",
+      "filename": "img-poster-mustang-gtd.jpg",
+      "originalName": "GTD_Car_3884ee8d.jpg",
+      "mimeType": "image/jpeg",
+      "size": 327160,
+      "enabled": true,
+      "featured": true,
+      "order": 0,
+      "createdAt": "2026-12-23T13:16:04.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-havells-trimmer-product-post-2",
+      "title": "Havells Trimmer Product Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-havells-trimmer.jpg",
+      "filename": "img-poster-havells-trimmer.jpg",
+      "originalName": "havels_dd2a3a38.jpg",
+      "mimeType": "image/jpeg",
+      "size": 178534,
+      "enabled": true,
+      "featured": false,
+      "order": 1,
+      "createdAt": "2026-12-23T13:16:03.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-model-editorial-fashion-post-3",
+      "title": "Model Editorial Fashion Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-model-studio.jpg",
+      "filename": "img-poster-model-studio.jpg",
+      "originalName": "MODEL_a652b050.jpg",
+      "mimeType": "image/jpeg",
+      "size": 134092,
+      "enabled": true,
+      "featured": false,
+      "order": 2,
+      "createdAt": "2026-12-23T13:16:02.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-nike-airforce-limited-editio-4",
+      "title": "Nike AirForce Limited Edition Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-nike-airforce.jpg",
+      "filename": "img-poster-nike-airforce.jpg",
+      "originalName": "nike_91159a58.jpg",
+      "mimeType": "image/jpeg",
+      "size": 144384,
+      "enabled": true,
+      "featured": false,
+      "order": 3,
+      "createdAt": "2026-12-23T13:16:01.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-photoshop-full-course-in-3-h-5",
+      "title": "Photoshop Full Course In 3 Hours Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-photoshop-course.jpg",
+      "filename": "img-thumb-photoshop-course.jpg",
+      "originalName": "thumbnail_12_b7f05300.jpg",
+      "mimeType": "image/jpeg",
+      "size": 287405,
+      "enabled": true,
+      "featured": false,
+      "order": 4,
+      "createdAt": "2026-12-23T13:06:06.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-start-graphic-design-from-ze-6",
+      "title": "Start Graphic Design from Zero Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-design-from-zero.jpg",
+      "filename": "img-thumb-design-from-zero.jpg",
+      "originalName": "thumbnail_7_-_Copy_425293cc.jpg",
+      "mimeType": "image/jpeg",
+      "size": 246393,
+      "enabled": true,
+      "featured": false,
+      "order": 5,
+      "createdAt": "2026-12-23T13:06:05.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-best-ai-tool-comparison-thum-7",
+      "title": "Best AI Tool Comparison Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-ai-comparison.jpg",
+      "filename": "img-thumb-ai-comparison.jpg",
+      "originalName": "thumbnail_6_-_Copy_1ff27621.jpg",
+      "mimeType": "image/jpeg",
+      "size": 286620,
+      "enabled": true,
+      "featured": false,
+      "order": 6,
+      "createdAt": "2026-12-23T13:06:04.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-jallianwala-bagh-documentary-8",
+      "title": "Jallianwala Bagh Documentary Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-jallianwala-bagh.jpg",
+      "filename": "img-thumb-jallianwala-bagh.jpg",
+      "originalName": "thumbnail_3_-_Copy_9afe40ee.jpg",
+      "mimeType": "image/jpeg",
+      "size": 250873,
+      "enabled": true,
+      "featured": false,
+      "order": 7,
+      "createdAt": "2026-12-23T13:06:03.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-class-10-the-necklace-one-sh-9",
+      "title": "Class 10 The Necklace One Shot Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-the-necklace.jpg",
+      "filename": "img-thumb-the-necklace.jpg",
+      "originalName": "Nackles_-_Copy_3b38ff63.jpg",
+      "mimeType": "image/jpeg",
+      "size": 238541,
+      "enabled": true,
+      "featured": false,
+      "order": 8,
+      "createdAt": "2026-12-23T13:06:02.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-not-guilty-dramatic-thumbnai-10",
+      "title": "Not Guilty Dramatic Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-not-guilty.jpg",
+      "filename": "img-thumb-not-guilty.jpg",
+      "originalName": "thumbnail_11_-_Copy_a0889485.jpg",
+      "mimeType": "image/jpeg",
+      "size": 260210,
+      "enabled": true,
+      "featured": false,
+      "order": 9,
+      "createdAt": "2026-12-23T13:06:01.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-job-vs-youtube-earnings-thum-11",
+      "title": "Job vs YouTube Earnings Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-job-vs-youtube.jpg",
+      "filename": "img-thumb-job-vs-youtube.jpg",
+      "originalName": "thumbnail_1_581b4026.jpg",
+      "mimeType": "image/jpeg",
+      "size": 177533,
+      "enabled": true,
+      "featured": false,
+      "order": 10,
+      "createdAt": "2026-12-23T13:02:02.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-remove-background-tutorial-t-12",
+      "title": "Remove Background Tutorial Thumbnail",
+      "category": "YouTube Thumbnail Design",
+      "url": "/uploads/img-thumb-remove-bg.jpg",
+      "filename": "img-thumb-remove-bg.jpg",
+      "originalName": "thumbnail_2_0a2a54ca.jpg",
+      "mimeType": "image/jpeg",
+      "size": 168266,
+      "enabled": true,
+      "featured": false,
+      "order": 11,
+      "createdAt": "2026-12-23T13:02:01.000Z",
+      "updatedAt": "2026-12-23T14:46:04.030Z"
+    },
+    {
+      "id": "hero-poster-top-model",
+      "title": "Top Model Typography Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-top-model.jpg",
+      "filename": "img-poster-top-model.jpg",
+      "originalName": "top_model_e84bcd8c.jpg",
+      "mimeType": "image/jpeg",
+      "size": 379100,
+      "enabled": true,
+      "featured": false,
+      "order": 12,
+      "createdAt": "2026-12-23T16:10:01.000Z",
+      "updatedAt": "2026-12-23T16:10:01.000Z"
+    },
+    {
+      "id": "hero-poster-bmw-m4",
+      "title": "BMW M4 Competition Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-bmw-m4.png",
+      "filename": "img-poster-bmw-m4.png",
+      "originalName": "BMW_design_ce6ad113.png",
+      "mimeType": "image/png",
+      "size": 465954,
+      "enabled": true,
+      "featured": false,
+      "order": 13,
+      "createdAt": "2026-12-23T16:10:02.000Z",
+      "updatedAt": "2026-12-23T16:10:02.000Z"
+    },
+    {
+      "id": "hero-poster-mercedes-benz",
+      "title": "Mercedes-Benz Automotive Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-mercedes-benz.png",
+      "filename": "img-poster-mercedes-benz.png",
+      "originalName": "Untitled-1_14487a3b.png",
+      "mimeType": "image/png",
+      "size": 498413,
+      "enabled": true,
+      "featured": false,
+      "order": 14,
+      "createdAt": "2026-12-23T16:10:03.000Z",
+      "updatedAt": "2026-12-23T16:10:03.000Z"
+    },
+    {
+      "id": "hero-poster-flipkart-delivery",
+      "title": "Flipkart 10-Minute Delivery Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-flipkart-delivery.jpg",
+      "filename": "img-poster-flipkart-delivery.jpg",
+      "originalName": "flipcart_0acf09b7.jpg",
+      "mimeType": "image/jpeg",
+      "size": 260537,
+      "enabled": true,
+      "featured": false,
+      "order": 15,
+      "createdAt": "2026-12-23T16:10:04.000Z",
+      "updatedAt": "2026-12-23T16:10:04.000Z"
+    },
+    {
+      "id": "hero-poster-sony-ps5",
+      "title": "Sony PS5 DualSense Controller Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-sony-ps5.jpg",
+      "filename": "img-poster-sony-ps5.jpg",
+      "originalName": "sony_poster_f1a7f259.jpg",
+      "mimeType": "image/jpeg",
+      "size": 155616,
+      "enabled": true,
+      "featured": false,
+      "order": 16,
+      "createdAt": "2026-12-23T16:10:05.000Z",
+      "updatedAt": "2026-12-23T16:10:05.000Z"
+    },
+    {
+      "id": "hero-poster-time-to-travels",
+      "title": "Time to Travels Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-time-to-travels.jpg",
+      "filename": "img-poster-time-to-travels.jpg",
+      "originalName": "Untitled-1_4ec13d22.jpg",
+      "mimeType": "image/jpeg",
+      "size": 214709,
+      "enabled": true,
+      "featured": false,
+      "order": 17,
+      "createdAt": "2026-12-23T16:10:06.000Z",
+      "updatedAt": "2026-12-23T16:10:06.000Z"
+    },
+    {
+      "id": "hero-poster-cerelac-panda",
+      "title": "Nestle Cerelac Product Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-cerelac-panda.jpg",
+      "filename": "img-poster-cerelac-panda.jpg",
+      "originalName": "panda_d5a86b54.jpg",
+      "mimeType": "image/jpeg",
+      "size": 597831,
+      "enabled": true,
+      "featured": false,
+      "order": 18,
+      "createdAt": "2026-12-23T16:10:07.000Z",
+      "updatedAt": "2026-12-23T16:10:07.000Z"
+    },
+    {
+      "id": "hero-poster-birthday-devesh",
+      "title": "Happy Birthday Devesh Sir Poster",
+      "category": "Poster Design",
+      "url": "/uploads/img-poster-birthday-devesh.jpg",
+      "filename": "img-poster-birthday-devesh.jpg",
+      "originalName": "birthday_design_8db9660d.png",
+      "mimeType": "image/jpeg",
+      "size": 501025,
+      "enabled": true,
+      "featured": false,
+      "order": 19,
+      "createdAt": "2026-12-23T16:10:08.000Z",
+      "updatedAt": "2026-12-23T16:10:08.000Z"
+    }
+  ],
+  "profile": {
+    "fullName": "Aditya Raj",
+    "professionalTitle": "Graphic Designer",
+    "shortTagline": "Turning Ideas Into Visual Experiences",
+    "portfolioYear": "2026",
+    "heroIntro": "Hello! I'm Aditya Raj, a creative graphic designer passionate about creating meaningful visual experiences.",
+    "profilePhoto": "/uploads/img-profile-aditya-raj.png",
+    "aboutMe": "I'm Aditya Raj, a passionate graphic designer who loves transforming ideas into meaningful visual experiences. I specialize in creating eye-catching YouTube thumbnails, creative posters, brand identities, and social media designs.\n\nI believe great design is not just about appearance; it's about communicating ideas, creating emotions, and making a lasting impression.\n\nMy goal is to combine creativity, strategy, and attention to detail to create designs that stand out.",
+    "handwrittenTagline": "Let's create something amazing!",
+    "location": "Patna, India",
+    "email": "adityagraphicdesigner707@gmail.com",
+    "phone": "+91 7352115767",
+    "socials": {
+      "instagram": "",
+      "linkedin": "",
+      "dribbble": ""
+    },
+    "skills": [
+      {
+        "id": "photoshop",
+        "name": "Adobe Photoshop",
+        "shortLabel": "Ps",
+        "level": "Expert"
+      },
+      {
+        "id": "illustrator",
+        "name": "Adobe Illustrator",
+        "shortLabel": "Ai",
+        "level": "Expert"
+      }
+    ],
+    "timelineMode": "experience",
+    "experiences": [
+      {
+        "id": "exp-1",
+        "title": "Experience more than 3 years in Photoshop and Illustrator",
+        "organization": "Graphic Design",
+        "duration": "3+ Years",
+        "description": "Hands-on experience crafting high-impact YouTube thumbnails, posters, brand visuals, and social media designs using Adobe Photoshop and Adobe Illustrator."
+      }
+    ],
+    "learningJourney": [
+      {
+        "id": "learn-1",
+        "title": "[Core Foundation or Course]",
+        "organization": "[Self-Study / Institution Name]",
+        "duration": "[Start Date – End Date]",
+        "description": "[Share what you studied—such as typography, color theory, composition, or visual design fundamentals.]"
+      },
+      {
+        "id": "learn-2",
+        "title": "[Design Tools & Practice Projects]",
+        "organization": "[Personal Practice / Workshop]",
+        "duration": "[Start Date – End Date]",
+        "description": "[Document personal exercises, software milestones, or creative challenges you completed while building your craft.]"
+      }
+    ],
+    "services": [
+      {
+        "id": "srv-2",
+        "icon": "social",
+        "title": "Social Media Design",
+        "description": "Scroll-stopping posts, cohesive carousels, templates, and campaign graphics tailored for your audience."
+      }
+    ]
+  }
+}

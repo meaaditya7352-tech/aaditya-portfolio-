@@ -1,0 +1,6 @@
+{
+  "name": "Graphic Designer Portfolio",
+  "description": "A clean, customizable blue-and-white graphic designer portfolio website with organic wave accents, interactive project gallery, experience timeline, and live content editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
